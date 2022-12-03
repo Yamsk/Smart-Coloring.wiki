@@ -12,7 +12,7 @@ Convert a single black&white texture to any color/gradient/theme!
 
 *Not tested on URP or HDRP
 
-# Coloring with Smart-Coloring
+# Using Smart-Coloring
 ![image](https://user-images.githubusercontent.com/67230965/205441701-bb25c093-53f8-4aca-b5dc-8bc46903d8d3.png)
 
 ## Color Section:
@@ -50,7 +50,7 @@ _The golden parts in the above textures are static._
 <br>_Multiple Images_ is yet to be implemented.
 
 
-### **Basic steps:**
+# **Basic steps:**
 ![1](https://user-images.githubusercontent.com/67230965/205441745-7539b19e-36d4-453a-bd1a-112c1ad7fb81.png)
 
 ![2](https://user-images.githubusercontent.com/67230965/205441748-370cd3c9-ff73-4c53-93a8-5109fc7b248e.png)
