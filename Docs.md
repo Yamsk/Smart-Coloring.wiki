@@ -32,12 +32,10 @@ Convert a single black&white texture to any color/gradient/theme!
 <br>**The top button is set to ignore certain alpha values, thus not coloring shadows. The bottom one is not.**
 ## Grayscale Section:
 ![image](https://user-images.githubusercontent.com/67230965/205442232-28f11d38-3604-4f85-aa3f-fefc6e867113.png)
-
-Toggle _Support Partially Colored_ if your texture has some color values that should not be colored.
+<br>Toggle _Support Partially Colored_ if your texture has some color values that should not be colored.
 <br>_We can call them static as they will remain the same color through all iterations._
 ![image](https://user-images.githubusercontent.com/67230965/205442310-7ae0d391-f17f-4d89-988b-cd5a3948af7e.png)
-
-_The golden parts in the above textures are static._
+<br>_The golden parts in the above textures are static._
 <br>_Partially Colored Interval_ is the threshold where a color is considered colored.
 
 ![image](https://user-images.githubusercontent.com/67230965/205442440-2e8b26d9-8e52-4306-af0b-04d0159ecc82.png)
