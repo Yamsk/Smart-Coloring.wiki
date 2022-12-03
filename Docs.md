@@ -26,7 +26,7 @@ Convert a single black&white texture to any color/gradient/theme!
 
 ![5](https://user-images.githubusercontent.com/67230965/205441751-e80a62ad-2ae1-4a9a-a67b-1ba7bb6ea064.png)
 
-### Color Section:
+## Color Section:
 ![image](https://user-images.githubusercontent.com/67230965/205441791-ab4e6ec3-841e-477f-b7be-b583536abd57.png)
 <br>_Blacks, Grays and Whites_ are the colors you wish to assign to their respective values.
 <br>_For example, setting the Blacks value to red will color all the black pixels with red._
@@ -34,12 +34,12 @@ Convert a single black&white texture to any color/gradient/theme!
 ![image](https://user-images.githubusercontent.com/67230965/205441883-d729dc10-b693-410e-85aa-b39111c49812.png)
 <br>_Blacks Threshold, Grays Threshold_ and _Whites Threshold_ are the ranges in which a pixel is considered as it's respective value.
 
-### Alpha Section:
+## Alpha Section:
 ![image](https://user-images.githubusercontent.com/67230965/205442112-1ebebead-f877-481b-9224-29c9e8df7f5d.png)
 <br>_Alpha Clipping_ sets the value in which a pixel will be **discarded**
 <br>_Alpha Ignoring_ sets the value in which a pixel will **not** be colored, thus ignored.
 
-### Grayscale Section:
+## Grayscale Section:
 ![image](https://user-images.githubusercontent.com/67230965/205442232-28f11d38-3604-4f85-aa3f-fefc6e867113.png)
 
 Toggle _Support Partially Colored_ if your texture has some color values that should not be colored.
@@ -51,9 +51,9 @@ _The golden parts in the above textures are static._
 
 ![image](https://user-images.githubusercontent.com/67230965/205442440-2e8b26d9-8e52-4306-af0b-04d0159ecc82.png)
 <br>_For example, this light pink color might be considered white and be colored, or be considered colored and be ignored._
+<br>_Whiteness Ignore_ is the value where a color is considered white.
 
-_Whiteness Ignore_ is the value where a color is considered white.
-
+### Other Section:
 ![image](https://user-images.githubusercontent.com/67230965/205442510-27e154df-10a7-4b1c-8197-806c66a862e2.png)
 <br>_Support Canvas Group_ can be toggled if a CG is controlling this Image's alpha channel.
 <br>_Multiple Images_ is yet to be implemented.
