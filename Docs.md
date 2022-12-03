@@ -15,17 +15,6 @@ Convert a single black&white texture to any color/gradient/theme!
 # Coloring with Smart-Coloring
 ![image](https://user-images.githubusercontent.com/67230965/205441701-bb25c093-53f8-4aca-b5dc-8bc46903d8d3.png)
 
-### **Basics:**
-![1](https://user-images.githubusercontent.com/67230965/205441745-7539b19e-36d4-453a-bd1a-112c1ad7fb81.png)
-
-![2](https://user-images.githubusercontent.com/67230965/205441748-370cd3c9-ff73-4c53-93a8-5109fc7b248e.png)
-
-![3](https://user-images.githubusercontent.com/67230965/205441749-9bf310fc-5415-471b-9159-a8334764124f.png)
-
-![4](https://user-images.githubusercontent.com/67230965/205441750-82414763-5c92-4728-987c-58d619d87b76.png)
-
-![5](https://user-images.githubusercontent.com/67230965/205441751-e80a62ad-2ae1-4a9a-a67b-1ba7bb6ea064.png)
-
 ## Color Section:
 ![image](https://user-images.githubusercontent.com/67230965/205441791-ab4e6ec3-841e-477f-b7be-b583536abd57.png)
 <br>_Blacks, Grays and Whites_ are the colors you wish to assign to their respective values.
@@ -60,3 +49,14 @@ _The golden parts in the above textures are static._
 <br>_Support Canvas Group_ can be toggled if a CG is controlling this Image's alpha channel.
 <br>_Multiple Images_ is yet to be implemented.
 
+
+### **Basic steps:**
+![1](https://user-images.githubusercontent.com/67230965/205441745-7539b19e-36d4-453a-bd1a-112c1ad7fb81.png)
+
+![2](https://user-images.githubusercontent.com/67230965/205441748-370cd3c9-ff73-4c53-93a8-5109fc7b248e.png)
+
+![3](https://user-images.githubusercontent.com/67230965/205441749-9bf310fc-5415-471b-9159-a8334764124f.png)
+
+![4](https://user-images.githubusercontent.com/67230965/205441750-82414763-5c92-4728-987c-58d619d87b76.png)
+
+![5](https://user-images.githubusercontent.com/67230965/205441751-e80a62ad-2ae1-4a9a-a67b-1ba7bb6ea064.png)
