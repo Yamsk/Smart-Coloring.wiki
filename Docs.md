@@ -39,6 +39,8 @@ Convert a single black&white texture to any color/gradient/theme!
 <br>_Alpha Clipping_ sets the value in which a pixel will be **discarded**
 <br>_Alpha Ignoring_ sets the value in which a pixel will **not** be colored, thus ignored.
 
+![image](https://user-images.githubusercontent.com/67230965/205442765-acb2b5a5-4690-4e30-adca-7c32662c4d12.png)
+<br>**The top button is set to ignore certain alpha values, thus not coloring shadows. The bottom one is not.**
 ## Grayscale Section:
 ![image](https://user-images.githubusercontent.com/67230965/205442232-28f11d38-3604-4f85-aa3f-fefc6e867113.png)
 
