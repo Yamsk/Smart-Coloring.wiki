@@ -45,5 +45,19 @@ _Alpha Ignoring_ sets the value in which a pixel will **not** be colored, thus i
 ### Grayscale Section:
 ![image](https://user-images.githubusercontent.com/67230965/205442232-28f11d38-3604-4f85-aa3f-fefc6e867113.png)
 
-_Toggle Support Partially Colored_ if your texture has some color values that should not be colored. _We can call them static as they will remain the same color through all iterations._
+Toggle _Support Partially Colored_ if your texture has some color values that should not be colored. _We can call them static as they will remain the same color through all iterations._
 ![image](https://user-images.githubusercontent.com/67230965/205442310-7ae0d391-f17f-4d89-988b-cd5a3948af7e.png)
+_The golden parts in the above textures are static._
+
+_Partially Colored Interval_ is the threshold where a color is considered colored.
+![image](https://user-images.githubusercontent.com/67230965/205442440-2e8b26d9-8e52-4306-af0b-04d0159ecc82.png)
+
+_For example, this light pink color might be considered white and be colored, or be considered colored and be ignored._
+
+_Whiteness Ignore_ is the value where a color is considered white.
+
+![image](https://user-images.githubusercontent.com/67230965/205442510-27e154df-10a7-4b1c-8197-806c66a862e2.png)
+
+_Support Canvas Group_ can be toggled if a CG is controlling this Image's alpha channel.
+_Multiple Images_ is yet to be implemented.
+
