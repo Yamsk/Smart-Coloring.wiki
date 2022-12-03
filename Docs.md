@@ -36,7 +36,14 @@ _For example, setting the Blacks value to red will color all the black pixels wi
 
 _Blacks Threshold, Grays Threshold_ and _Whites Threshold_ are the ranges in which a pixel is considered as it's respective value.
 
+### Alpha Section:
 ![image](https://user-images.githubusercontent.com/67230965/205442112-1ebebead-f877-481b-9224-29c9e8df7f5d.png)
 
 _Alpha Clipping_ sets the value in which a pixel will be **discarded**
 _Alpha Ignoring_ sets the value in which a pixel will **not** be colored, thus ignored.
+
+### Grayscale Section:
+![image](https://user-images.githubusercontent.com/67230965/205442232-28f11d38-3604-4f85-aa3f-fefc6e867113.png)
+
+_Toggle Support Partially Colored_ if your texture has some color values that should not be colored. _We can call them static as they will remain the same color through all iterations._
+![image](https://user-images.githubusercontent.com/67230965/205442310-7ae0d391-f17f-4d89-988b-cd5a3948af7e.png)
