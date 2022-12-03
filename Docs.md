@@ -28,9 +28,15 @@ Convert a single black&white texture to any color/gradient/theme!
 
 ### Color Section:
 ![image](https://user-images.githubusercontent.com/67230965/205441791-ab4e6ec3-841e-477f-b7be-b583536abd57.png)
-_Blacks, Grays and Whites_ are the colors you wish to assign to their respective values.
 
+_Blacks, Grays and Whites_ are the colors you wish to assign to their respective values.
 _For example, setting the Blacks value to red will color all the black pixels with red._
 
 ![image](https://user-images.githubusercontent.com/67230965/205441883-d729dc10-b693-410e-85aa-b39111c49812.png)
+
 _Blacks Threshold, Grays Threshold_ and _Whites Threshold_ are the ranges in which a pixel is considered as it's respective value.
+
+![image](https://user-images.githubusercontent.com/67230965/205442112-1ebebead-f877-481b-9224-29c9e8df7f5d.png)
+
+_Alpha Clipping_ sets the value in which a pixel will be **discarded**
+_Alpha Ignoring_ sets the value in which a pixel will **not** be colored, thus ignored.
